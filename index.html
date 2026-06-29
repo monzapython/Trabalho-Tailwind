@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style - Produtos para pets com estilo</title>
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="bg-white shadow-md px-6 py-4 flex items-center justify-between flex-wrap gap-4">
+        <div class="logo">
+            <img src="img/logo.png.png" alt="Pet&Style Logo" class="h-40 rounded-full"  />
+        </div>
+        <nav class="flex gap-6 text-gray-700 font-medium">
+            <a href="#" class="hover:text-pink-600">Home</a>
+            <a href="#produtos" class="hover:text-purple-600">Produtos</a>
+            <a href="#depoimentos" class="hover:text-purple-600">Depoimentos</a>
+            <a href="#contato" class="hover:text-purple-600">Contato</a>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="bg-purple-100 py-20 px-6 text-center flex flex-col items-center gap-6">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-800 max-w-2xl">
+            Estilo e conforto para seu pet 🐾
+        </h1>
+        <p class="text-lg text-gray-600 max-w-xl">
+            Produtos feitos com amor, design e qualidade para quem faz parte da família.
+        </p>
+
+        <img src="img/loja.png" alt="Interior da loja Pet&Style" class="w-full max-w-3xl rounded-xl shadow-lg mt-4">
+
+        <a href="#produtos" class="bg-purple-600 hover:bg-purple-700 text-white font-semibold px-8 py-3 rounded-full transition">
+            Ver produtos
+        </a>
+    </section>
+
+    <!-- ===== PRODUTOS ===== -->
+    <section id="produtos" class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-10">Produtos em destaque</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/camaestrela.png" alt="Cama estrela" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
+                </div>
+                <div class="p-4">
+                    <h3 class="text-xl font-semibold">Cama estrela</h3>
+                    <p class="text-gray-500 text-sm">Cama acolchoada com fundo antiderrapante.</p>
+                    <p class="text-purple-600 font-bold text-lg mt-2">R$ 189,90</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/brinquedointerativo.png" alt="Brinquedo interativo" class="w-full h-full" object-cover transition-transform duration-300 hover:scale-105" />
+                </div>
+                <div class="p-4">
+                    <h3 class="text-xl font-semibold">Brinquedo interativo</h3>
+                    <p class="text-gray-500 text-sm">Com barulho e corda resistente.</p>
+                    <p class="text-purple-600 font-bold text-lg mt-2">R$ 49,90</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/coleirapersonalizavel.png" alt="Coleira personalizada" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
+                </div>
+                <div class="p-4">
+                    <h3 class="text-xl font-semibold">Coleira personalizada</h3>
+                    <p class="text-gray-500 text-sm">Com nome e ajuste macio.</p>
+                    <p class="text-purple-600 font-bold text-lg mt-2">R$ 79,90</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 overflow-hidden">
+                    <img src="img/kitbanhoetosa.png" alt="Kit banho & tosa" class="w-full h-full object-cover transition-transform duration-300 hover:scale-105" />
+                </div>
+                <div class="p-4">
+                    <h3 class="text-xl font-semibold">Kit banho & tosa</h3>
+                    <p class="text-gray-500 text-sm">Shampoo, condicionador e perfume.</p>
+                    <p class="text-purple-600 font-bold text-lg mt-2">R$ 99,90</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section id="depoimentos" class="bg-gray-50 py-16 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-800 mb-10">O que nossos clientes dizem</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-gray-700 italic">“Minha cachorra ama a cama estrela! Dorme feito uma princesa.”</p>
+                    <p class="mt-4 font-semibold text-purple-600">— Ana Paula</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-gray-700 italic">“Os brinquedos são super resistentes. Meu pitbull aprovou!”</p>
+                    <p class="mt-4 font-semibold text-purple-600">— Carlos Eduardo</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-gray-700 italic">“A coleira personalizada ficou linda! Chegou bem antes do prazo.”</p>
+                    <p class="mt-4 font-semibold text-purple-600">— Mariana Silva</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="max-w-4xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Fale com a gente</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div>
+                <p class="text-gray-700"><span class="font-semibold">✉️</span> contato@petestyle.com.br</p>
+                <p class="text-gray-700 mt-2"><span class="font-semibold">📞</span> (11) 99999-8888</p>
+                <p class="text-gray-700 mt-2"><span class="font-semibold">📍</span> Rua dos Pets, 123 — São Paulo, SP</p>
+            </div>
+            <form class="flex flex-col gap-4">
+                <input type="text" placeholder="Seu nome" class="border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400" />
+                <input type="email" placeholder="Seu e-mail" class="border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-400" />
+                <textarea rows="3" placeholder="Sua mensagem..." class="border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-400"></textarea>
+                <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 rounded-xl transition">
+                    Enviar mensagem
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-gray-800 text-white text-center py-6 mt-10">
+        <p class="text-sm">© 2026 Pet&Style — Feito com 🐾 por quem ama pets.</p>
+    </footer>
+
+</body>
+</html>
